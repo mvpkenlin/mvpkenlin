@@ -72,3 +72,5 @@
 mvpkenlin/mvpkenlin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=mvpkenlin&theme=0)](https://git-wrapped.com/profiles/mvpkenlin)
