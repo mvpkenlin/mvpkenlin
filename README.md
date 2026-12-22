@@ -11,20 +11,35 @@
   - Microsoft Certified Trainer Community Lead
   - MCP+I, MCSE, MCDST, MCSE+I, MCSD, MCDBA, MCSA, MCAD, MCITP, MCTS, MCPD 
   - Microsoft Certified:
-    - Azure AI Fundamental
-    - Azure Data Fundamental
+    - AI Transformation Leader
+    - Agentic AI Business Solutions Architect Expert
+    - Multi-Agent AI Solutions Expert
+    - DevOps Engineer Expert
+    - Azure Solutions Architect Expert
+    - Azure Administrator Associate
     - Azure Developer Associate
     - Azure AI Engineer Associate
-    - Azure Administrator Associate
+    - Azure AI Apps and Agents Developer Associate
+    - Azure AI Cloud Developer Associate
+    - AI Agent Builder Associate
+    - Intelligent Applications Builder Associate
+    - SQL AI Developer Associate
     - Fabric Data Engineer Associate
     - Azure Security Engineer Associate
-    - Information Protection and Compliance Administrator Associate 
-    - Azure Solution Architect Expert
-    - Azure DevOps Engineer Expert 
+    - Cloud and AI Security Engineer Associate
+    - AI Business Professional
+    - Cybersecurity Business Professional (beta)
+    - Azure AI Fundamentals
+    - Azure Data Fundamentals
+  - Microsoft 365 Certified:
+    - Microsoft 365 and AI Services Administrator Associate
+    - Copilot and Agent Administration Fundamentals
   - Microsoft Certification on Visual Studio .NET University
 #### GitHub
   - GitHub Foundations Certification
   - GitHub Copilot Certification
+  - GitHub Advanced Security Certification
+  - GitHub Certified: Agentic AI Developer
 #### Google Cloud
   - Google Cloud Innovator
   - Certified Cloud Digital Leader
